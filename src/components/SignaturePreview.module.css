@@ -1,0 +1,12 @@
+.wrapper {
+  width: 660px;
+  max-width: 100%;
+  margin-bottom: 28px;
+  box-shadow: 0 12px 60px rgba(0,0,0,0.7);
+  border-radius: 8px;
+  overflow: visible;
+}
+
+.preview {
+  background: transparent;
+}

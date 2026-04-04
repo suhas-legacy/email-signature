@@ -1,0 +1,25 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --gold: #B8860B;
+  --gold-light: #D4A017;
+  --gold-bright: #FFD700;
+  --gold-gradient: linear-gradient(135deg, #8B6914 0%, #D4A017 40%, #FFD700 60%, #B8860B 100%);
+  --purple: #5B2D8E;
+  --purple-accent: #7B3FBE;
+  --dark: #1a1a1a;
+  --white: #ffffff;
+  --border: #C9A227;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background: #0d0d0d;
+  min-height: 100vh;
+  color: #fff;
+  overflow-x: hidden;
+}
