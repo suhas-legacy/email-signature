@@ -17,10 +17,15 @@ const DEFAULTS = {
 
 export default function App() {
   const [values, setValues] = useState(DEFAULTS);
+  const [template, setTemplate] = useState('classic');
   const [toast, setToast] = useState({ message: '', visible: false });
 
   const handleChange = useCallback((field, value) => {
     setValues(prev => ({ ...prev, [field]: value }));
+  }, []);
+
+  const handleTemplateChange = useCallback((newTemplate) => {
+    setTemplate(newTemplate);
   }, []);
 
   const signatureHTML = getSignatureHTML(
@@ -29,6 +34,7 @@ export default function App() {
     values.email       || DEFAULTS.email,
     values.phone       || DEFAULTS.phone,
     values.website     || DEFAULTS.website,
+    template,
   );
 
   const showToast = (message) => {
@@ -63,7 +69,7 @@ export default function App() {
       <p className={styles.subtitle}>Email Signature Generator</p>
 
       {/* Form */}
-      <SignatureForm values={values} onChange={handleChange} />
+      <SignatureForm values={values} onChange={handleChange} template={template} onTemplateChange={handleTemplateChange} />
 
       {/* Preview label */}
       <p className={styles.previewLabel}>✦ Live Preview ✦</p>

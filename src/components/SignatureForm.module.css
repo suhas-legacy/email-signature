@@ -57,3 +57,40 @@
 .input::placeholder {
   color: rgba(255,255,255,0.2);
 }
+
+.templateSection {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(184,134,11,0.2);
+}
+
+.select {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(184,134,11,0.3);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: #fff;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.88rem;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+  width: 100%;
+  cursor: pointer;
+}
+
+.select:focus {
+  border-color: #D4A017;
+  background: rgba(255,255,255,0.08);
+}
+
+.select option {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.templateDesc {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.5);
+  margin-top: 8px;
+  font-style: italic;
+}
